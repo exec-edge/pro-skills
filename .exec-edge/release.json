@@ -20,6 +20,13 @@
       "topic": "Team Management",
       "exampleAsk": "Help me understand why my team is missing commitments",
       "files": []
+    },
+    {
+      "slug": "year-end-review",
+      "title": "Year-end review",
+      "topic": "Team Management",
+      "exampleAsk": "Help me review my year and decide what to stop doing in 2027.",
+      "files": []
     }
   ]
 }
