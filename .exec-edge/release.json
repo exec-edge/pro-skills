@@ -1,6 +1,13 @@
 {
   "skills": [
     {
+      "slug": "board-meeting-prep",
+      "title": "Board meeting prep",
+      "topic": "Board and investors",
+      "exampleAsk": "Help me prepare for the board meeting",
+      "files": []
+    },
+    {
       "slug": "commitment-check",
       "title": "Commitment check",
       "topic": "Team Management",
