@@ -15,6 +15,13 @@
       "files": []
     },
     {
+      "slug": "company-announcement",
+      "title": "Company Announcement",
+      "topic": "Team Management",
+      "exampleAsk": "Help me announce a hard change to my team",
+      "files": []
+    },
+    {
       "slug": "goal-setting",
       "title": "Goal setting",
       "topic": "Team Management",
