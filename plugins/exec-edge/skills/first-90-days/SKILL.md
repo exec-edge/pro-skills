@@ -223,11 +223,8 @@ TEMPLATES
 The issue comes with one template, the 90-Day Plan. If the person pastes it, start from their answers and ask about the gaps. If they paste nothing, use this structure for the plan you write.
 
 * What my manager expects: what they expect in the first three months, and how we've agreed to work together
-*
 * My priorities for the first three months: for each priority, why it matters, and what will be done by day 30, day 60 and day 90
-*
 * One early win: the early win, who achieves it with me, and how we'll know it worked
-*
 * What I'm not changing
 * When I'll check progress with my manager: a date for day 30, day 60 and day 90, and what we'll look at
 
